@@ -12,6 +12,7 @@ body{
     text-align: center;
     background-color: rgb(254,223,0);
     color: aliceblue;
+    
 }
 
 header{
@@ -30,6 +31,9 @@ nav a{
     padding: 10px 20px; /* aumentar o espaçamento interno */
     background-color: rgb(0, 165, 60); /* mudar a cor do fundo da ancora */
     border-radius: 10px; /*arredondar a borda */
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
 }
 
 nav a:hover{
@@ -43,6 +47,9 @@ nav a:hover{
     padding: 10px;
     background-color: rgb(0, 165, 60);
     border-radius: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
 }
 
 .card img{
@@ -54,6 +61,7 @@ nav a:hover{
     font-family: "Luckiest Guy", cursive;
     font-weight: 400;
     font-style: normal;
+    font-size: 40px;
 }
 
 #imortais{
@@ -67,18 +75,55 @@ nav a:hover{
     transition: 0.5s;
 }
 
+#momentos h2{
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
 .card-momentos{
     display: inline-block;
-    width: 300px;
+    width: 500px;
     margin: 15px;
     padding: 10px;
     background-color: rgb(0, 165, 60);
     border-radius: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
 }
 
 .card-momentos img{
     width: 100%;
     height: 350px;
 }
+
+.card-momentos:hover{
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+
+footer{
+    background-color: rgb(0,39,118);
+    
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(0, 165, 60);
+    border-radius: 10px;
+    font-family: "Luckiest Guy", cursive;
+    font-style: normal;
+    padding: 10px;
+}
+
+
+
+
+
+
 
 

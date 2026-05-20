@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+/*  genialidade - cinza - 2 
+    liderança - azul - 2
+    goleador - verde - 2 
+    velocidade - rosa - 2
+    driblador - amarelo - 2
+    magia - roxo - 1
+    oportunista - verde escuro - 1
+    técnica - azul marinho - 1
+    precisão - vinho - 1
+    explosão - laranja - 1
+    força - vermelho - 1
+*/
+
+#idolos{
+    background-color: rgb(254,223,0);
+    padding: 50px 20px;
+}
+
+/*título da página*/
+#idolos h2{
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+/*alterando a posição dos card*/
+.container-idolos{
+    display: flex; /*ativa o display do tipo flexbox*/
+    flex-wrap: wrap; /*permite quebrar a linha se não houver espaço suficiente*/
+    gap: 30px;/*espaçamento entre os cards*/
+
+    /*centralizar os cards no eixo principal*/
+    justify-content: center;
+
+    /*deixa todos os itens "esticados" ou seja do mesmo tamanho*/
+    align-items: stretch;
+}
+
+/*alterar o estilo dos cards*/
+
+.item{
+    width: 250px;
+    background-color: rgb(0, 165, 60);
+    border: 10px;
+    padding: 20px;
+    display: flex; /*ativa o display flexbox*/
+    flex-direction: column;
+}
+
+
