@@ -38,6 +38,7 @@ nav a{
 
 nav a:hover{
     background-color: rgb(92, 214, 137); 
+    box-shadow: 0px 0px 40px 6px #00a53c;
 }
 
 .card{
@@ -73,6 +74,11 @@ nav a:hover{
 .card:hover{
     transform: translateY(-10px);
     transition: 0.5s;
+    box-shadow: 0px 0px 40px 6px #00a53c;
+}
+
+.card:active{
+    background-color: rgb(0, 109, 40);
 }
 
 #momentos h2{
@@ -80,8 +86,6 @@ nav a:hover{
     font-weight: 400;
     font-style: normal;
 }
-
-
 
 .card-momentos{
     display: inline-block;
@@ -103,6 +107,11 @@ nav a:hover{
 .card-momentos:hover{
     transform: translateY(-10px);
     transition: 0.5s;
+    box-shadow: 0px 0px 40px 6px #00a53c;
+}
+
+.card-momentos:active{
+    background-color: rgb(0, 109, 40);
 }
 
 footer{
@@ -118,6 +127,17 @@ footer a{
     font-family: "Luckiest Guy", cursive;
     font-style: normal;
     padding: 10px;
+}
+
+footer a:hover{
+    background-color: rgb(92, 214, 137); 
+    box-shadow: 0px 0px 40px 6px #00a53c;
+}
+
+@media(max-width: 600px){
+    .card-momentos{
+        width: 331px;
+    }
 }
 
 
